@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>FocusForge | Settings</title>
+
+    <link href="styles.css" rel="stylesheet" />
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⏳</text></svg>">
+</head>
+
+<body class="bg-off-white" data-version="2.0">
+
+    <header class="settings-header">
+        <div class="brand-container">
+            <h1 class="text-4xl text-charcoal font-extrabold tracking-tight mb-2">
+                Settings
+            </h1>
+            <div class="w-8 h-1 bg-primary rounded-full" style="background-color: var(--color-primary);"></div>
+        </div>
+    </header>
+
+    <main class="settings-main space-y-16">
+        <section>
+            <h2 class="settings-section-title">
+                <!-- Schedule SVG -->
+                <svg class="mr-2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                    style="width: 1.25rem; height: 1.25rem; fill: currentColor;">
+                    <path
+                        d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z" />
+                    <path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z" />
+                </svg>
+                Timer Defaults
+            </h2>
+            <div class="settings-grid">
+                <div class="input-group">
+                    <label>Default Focus Time</label>
+                    <div class="input-wrapper">
+                        <input id="focus-time" class="input-field" placeholder="25" type="number" value="25" />
+                        <span class="input-suffix">min</span>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label>Short Break</label>
+                    <div class="input-wrapper">
+                        <input id="short-break" class="input-field" placeholder="5" type="number" value="5" />
+                        <span class="input-suffix">min</span>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label>Long Break</label>
+                    <div class="input-wrapper">
+                        <input id="long-break" class="input-field" placeholder="15" type="number" value="15" />
+                        <span class="input-suffix">min</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="flex-container"
+            style="display: flex; flex-direction: column; align-items: center; gap: 2rem; margin-top: 2rem;">
+            <button id="save-settings-btn" class="btn-primary"
+                style="width: auto; padding-left: 5rem; padding-right: 5rem;">
+                Save Changes
+            </button>
+            <a class="text-sm font-medium text-gray-400 hover:text-charcoal transition-colors flex items-center group"
+                href="index.html"
+                style="font-size: 0.875rem; font-weight: 500; color: var(--color-gray-400); text-decoration: none; display: flex; align-items: center;">
+                <!-- Arrow Back SVG -->
+                <svg class="mr-1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                    style="width: 1rem; height: 1rem; fill: currentColor;">
+                    <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z" />
+                </svg>
+                Back to Dashboard
+            </a>
+        </div>
+    </main>
+
+    <div class="bg-blobs">
+        <div class="blob blob-1"
+            style="top: 0; right: 0; transform: translate(50%, -50%); height: 500px; width: 500px;"></div>
+        <div class="blob blob-2"
+            style="bottom: 0; left: 0; transform: translate(-50%, 50%); height: 500px; width: 500px;"></div>
+    </div>
+
+    <script src="app.js" defer></script>
+</body>
+
+</html>
